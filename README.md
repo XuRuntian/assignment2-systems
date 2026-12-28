@@ -11,9 +11,8 @@ raise a GitHub issue or open a pull request with a fix.
 This directory is organized as follows:
 
 - [`./cs336-basics`](./cs336-basics): directory containing a module
-  `cs336_basics` and its associated `pyproject.toml`. This module contains the staff 
-  implementation of the language model from assignment 1. If you want to use your own 
-  implementation, you can replace this directory with your own implementation.
+  `cs336_basics` and its associated `pyproject.toml`. This copy uses the
+  language model from the local `assignment1-basics` repository.
 - [`./cs336_systems`](./cs336_systems): This folder is basically empty! This is the
   module where you will implement your optimized Transformer language model. 
   Feel free to take whatever code you need from assignment 1 (in `cs336-basics`) and copy it 

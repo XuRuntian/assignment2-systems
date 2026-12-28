@@ -1,9 +1,8 @@
-# CS336 Spring 2024 Assignment 1: Basics
+# CS336 Assignment 1 model for Assignment 2
 
-This folder contains the files from assignment 1 that you'll need for assignment
-2, so you can do assignment 2 without having done assignment 1. **If you've
-completed assignment 1, feel free to replace the contents of this directory with
-your own implementation.**
+The `cs336_basics` package is a standalone copy from `assignment1-basics`.
+Changes in that repository do not propagate here automatically.
 
-Note that this is not a complete implementation of assignment 1, just the bits
-that are carried forward for assignment 2.
+Import `TransformerLM` and `TransformerBlock` from `cs336_basics.model`.
+The same module exports `Embedding`, `Linear`, and `RMSNorm` for the FSDP tests.
+The AdamW optimizer lives in `cs336_basics.training.optimizer`.
